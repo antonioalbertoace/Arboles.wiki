@@ -49,4 +49,5 @@ def buscar(self, dato, a):
             if dato < a.dato:
                 return self.buscar(dato, a.left)
             else:
-                return self.buscar(dato, a.right)![](https://github.com/antonioalbertoace/Arboles/commit/5a7762ffc5caad4dc4f4eee9392546ea71533bbe)
+                return self.buscar(dato, a.right)
+![](https://github.com/antonioalbertoace)
