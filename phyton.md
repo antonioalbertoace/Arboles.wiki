@@ -50,4 +50,5 @@ def buscar(self, dato, a):
                 return self.buscar(dato, a.left)
             else:
                 return self.buscar(dato, a.right)
+
 ![](https://github.com/antonioalbertoace)
