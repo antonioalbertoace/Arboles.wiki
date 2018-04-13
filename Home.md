@@ -36,7 +36,7 @@ System.out.println ( "\n\nRecorrido inorden" ); arbol.recorridoInorden(); // rea
 
 System.out.println ( "\n\nRecorrido postorden" ); arbol.recorridoPostorden(); // realiza recorrido postorden de arbol System.out.println(); } // fin de main } // fin de la clase PruebaArbol
 
-![](https://github.com/antonioalbertoace/Arboles/blob/master/arbol%20java.PNG)
+![](https://github.com/antonioalbertoace/Arboles/blob/master/java.PNG)
 
 
 phyton
