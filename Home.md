@@ -138,4 +138,4 @@ else:
 print()
 os.system("pause")
 print()
-![](https://github.com/antonioalbertoace/Arboles/blob/master/arbol1.png)
+![](https://github.com/antonioalbertoace/Arboles/blob/master/Captura.PNG)
